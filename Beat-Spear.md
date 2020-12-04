@@ -5,7 +5,7 @@ Beat Spear is a play style for Beat Saber where you can simulate the motions of 
 
 ## Why play Beat Spear?
 
-Beat Spear is fun! It can be a change from regular Beat Saber as it exercise differen muscles and uses differen techniques. For those using a tracker mounted on a stick you can use real martial arts techniques to play.  If you're using two controllers you can learn the technique of slashing by rotating your controllers around each other.  And if you're making videos Beat Spear can look really cool.
+Beat Spear is fun! It can be a change from regular Beat Saber as it exercise different muscles and uses different techniques. For those using a tracker mounted on a stick you can use real martial arts techniques to play.  If you're using two controllers you can learn the technique of slashing by rotating your controllers around each other.  And if you're making videos Beat Spear can look really cool.
 
 ## Installing the Mod
 
