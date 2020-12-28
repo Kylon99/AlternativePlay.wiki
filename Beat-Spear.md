@@ -2,7 +2,7 @@
 ## What is Beat Spear?
 ![Beat Spear](https://raw.githubusercontent.com/Kylon99/Kylon99WikiImages/master/AlternativePlay/BeatSpear/WhatIsBeatSpear.jpg)
 
-Beat Spear is a play style for Beat Saber where you can simulate the motions of using a one or two handed spear with two controllers or a tracker mounted on a shaft.  It is primarily meant to be played with the One Color option as there is only one 'saber' that will be used.
+Beat Spear is a play mode within Alternative Play where you can simulate the motions of using a one or two handed spear with two controllers or a tracker mounted on a shaft.  It is primarily meant to be played with the One Color option as there is only one 'saber' that will be used.
 
 ## Why play Beat Spear?
 
@@ -10,8 +10,7 @@ Beat Spear is fun! It can be a change from regular Beat Saber as it exercise dif
 
 ## Installing the Mod
 
-Beat Spear is part of the Alternative Play MOD for Beat Saber.  Find the latest release here:
-https://github.com/Kylon99/AlternativePlay/releases/
+Find the latest release here: https://github.com/Kylon99/AlternativePlay/releases/
 
 ## One Tracker Spear Mode
 [See the page regarding using trackers to play.](https://github.com/Kylon99/AlternativePlay/wiki/Using-Trackers)
